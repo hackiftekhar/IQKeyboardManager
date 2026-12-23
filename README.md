@@ -94,7 +94,7 @@ https://www.youtube.com/playlist?list=PL_csAAO9PQ8aTL87XnueOXi3RpWE2m_8v
 
 |                        | Minimum iOS Target | Minimum Xcode Version |
 |------------------------|--------------------|-----------------------|
-| IQKeyboardManagerSwift | iOS 13.0           | Xcode 13              |
+| IQKeyboardManagerSwift | iOS 15.0           | Xcode 13              |
 | Demo Project           |                    | Xcode 15              |
 
 #### Swift versions support

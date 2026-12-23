@@ -12,7 +12,7 @@ end
 
 
 #target "IQKeyboardManagerSwiftExampleExtension" do
-#  platform :ios, "13.0"
+#  platform :ios, "15.0"
 #
 #  pod "SwiftLint"
 #  pod "IQKeyboardManagerSwift", :path => "../"

@@ -10,7 +10,7 @@ Always reference these instructions first and fallback to search or bash command
 - **CRITICAL**: This is an iOS-specific library that requires macOS with Xcode for full development
 - Minimum Xcode 15 for Demo projects
 - Minimum Xcode 13 for library development  
-- iOS 13.0+ target for both Objective-C and Swift versions
+- iOS 15.0+ target for both Objective-C and Swift versions
 - Swift 5.7+ supported
 
 ### Dependency Management and Setup
@@ -287,7 +287,7 @@ IQKeyboardManager.shared.enableAutoToolbar = true
 
 **UI tests fail:**
 - Ensure iOS Simulator is available and running
-- Check that test devices match requirements (iOS 13.0+)
+- Check that test devices match requirements (iOS 15.0+)
 - Verify simulator has sufficient disk space
 
 ## CRITICAL: Timeout and Cancellation Guidelines
